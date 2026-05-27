@@ -1,0 +1,18 @@
+#BlueJ class context
+comment0.target=Grupos
+comment0.text=\r\nCalcular\ cu\u00E1nto\ gastar\u00EDa\ cada\ grupo\ en\ cada\ hotel\ y\ encontrar\ cu\u00E1l\ es\ el\ m\u00E1s\ barato\ para\ ellos\r\nENTRADA\r\nDatos\ de\ las\ habitaciones\ que\ necesita\ cada\ grupo\r\nCantidad\ de\ habitaciones\ dobles\ y\ sencillas\r\nDatos\ de\ los\ precios\ de\ las\ habitaciones\ en\ cada\ hotel\r\nPrecio\ de\ habitaciones\ dobles\ y\ sencillas\r\nSALIDA\r\nMostrar\ la\ tabla\ con\ el\ gasto\ total\ de\ cada\ grupo\ en\ cada\ hotel\r\nMostrar\ qu\u00E9\ hotel\ es\ el\ m\u00E1s\ barato\ para\ cada\ grupo\r\nPROCESO\r\nCrear\ una\ matriz\ para\ guardar\ las\ habitaciones\ que\ necesita\ cada\ grupo\r\nCrear\ una\ matriz\ para\ guardar\ los\ precios\ de\ los\ hoteles\r\nCrear\ una\ matriz\ para\ guardar\ los\ resultados\r\nPedir\ los\ datos\ de\ las\ dos\ matrices\r\n\r\nHacer\ la\ multiplicaci\u00F3n\ de\ las\ matrices\r\nCalcular\ el\ gasto\ de\ cada\ grupo\ en\ cada\ hotel\r\nGuardar\ los\ resultados\r\nMostrar\ la\ matriz\ con\ los\ gastos\ obtenidos\r\n\r\nBuscar\ el\ valor\ m\u00E1s\ peque\u00F1o\ de\ cada\ grupo\r\nIdentificar\ el\ hotel\ con\ menor\ costo\r\nMostrar\ el\ hotel\ recomendado\ para\ cada\ grupo\r\n\ @author\ (your\ name)\ \r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+comment2.params=matrizHoteles\ leer
+comment2.target=void\ llenarHoteles(int[][],\ java.util.Scanner)
+comment3.params=matrizPrecios\ leer
+comment3.target=void\ llenarPrecios(int[][],\ java.util.Scanner)
+comment4.params=matrizHoteles\ matrizPrecios\ matrizProducto
+comment4.target=void\ calcularProducto(int[][],\ int[][],\ int[][])
+comment5.params=matrizProducto
+comment5.target=void\ mostrarProducto(int[][])
+comment6.params=matrizProducto\ grupo
+comment6.target=void\ MasBaratoGrupo(int[][],\ int)
+comment7.params=matrizProducto
+comment7.target=void\ mostrarOptimosTodosGrupos(int[][])
+numComments=8
